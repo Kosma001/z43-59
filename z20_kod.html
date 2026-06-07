@@ -1,0 +1,41 @@
+<html>
+ <body>
+ <textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta charset="utf-8"><title>Zadanie20</title></head>
+<body>
+ 
+  A: x=<input id="xa"> y=<input id="ya"><br>
+  B: x=<input id="xb"> y=<input id="yb"><br>
+  C: x=<input id="xc"> y=<input id="yc"><br><br>
+
+  <button onclick="computeSides()">Oblicz</button>
+  <div id="out"></div>
+
+<script>
+function odleglosc(x1,y1,x2,y2){
+  return Math.sqrt((x1-x2)**2 + (y1-y2)**2);
+}
+
+function computeSides(){
+    var xa = parseFloat(document.getElementById('xa').value);
+    var ya = parseFloat(document.getElementById('ya').value);
+    var xb = parseFloat(document.getElementById('xb').value);
+    var yb = parseFloat(document.getElementById('yb').value);
+    var xc = parseFloat(document.getElementById('xc').value);
+    var yc = parseFloat(document.getElementById('yc').value);
+
+  var AB = odleglosc(xa,ya,xb,yb);
+  var BC = odleglosc(xb,yb,xc,yc);
+  var AC = odleglosc(xa,ya,xc,yc);
+
+  out.innerHTML =
+    "AB = "+AB+"<br>BC = "+BC+"<br>AC = "+AC;
+}
+</script>
+</body>
+</html>
+</textarea>
+ </body>
+</html>

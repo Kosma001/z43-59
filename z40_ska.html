@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+<meta charset="UTF-8">
+<title>Skawiński Z40_KOD</title>
+</head>
+
+<body>
+<div style="color:blue;font-size:30px;">
+<script>
+
+var x = prompt("podaj argument x=", "");
+var x_skaw = parseFloat(x);
+
+document.write("Wykonał: Kosma Skawiński<br>");
+document.write("czytany argument x = " + x_skaw + "<br>");
+
+function f_skaw(x_skaw) {
+    if (x_skaw >= 1) {
+        return 1;
+    }
+    if ((x_skaw >= -2) && (x_skaw < 1)) {
+        return x_skaw * x_skaw;
+    }
+    if (x_skaw < -2) {
+        return 4;
+    }
+}
+
+var wynik = f_skaw(x_skaw).toFixed(2);
+
+document.write("f(x) = " + wynik + "<br>");
+
+</script>
+</div>
+</body>
+</html>
+
+<!-- Skawiński Z40_KOD -->

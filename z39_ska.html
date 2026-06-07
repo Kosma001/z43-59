@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Skawiński Z39_JS</title>
+</head>
+
+<body>
+
+<h2 style="color:green;">MENU:</h2>
+<p style="color:red;">1 - CZERWONY</p>
+<p style="color:blue;">2 - NIEBIESKI</p>
+
+<input type="button" value="Oblicz" onclick="fun_ska()" />
+
+<script>
+function fun_ska() {
+
+var x_ska = prompt("Podaj kolor (1,2,czerwony,niebieski):", "");
+
+if(x_ska == 1 || x_ska.toLowerCase() == "czerwony") {
+document.write('<font color="red" size="7">wczytałeś kolor czerwony</font><br>');
+}
+else if(x_ska == 2 || x_ska.toLowerCase() == "niebieski") {
+document.write('<font color="blue" size="1">wczytałeś kolor niebieski</font><br>');
+}
+else {
+document.write("Niepoprawny wybór");
+}
+
+}
+</script>
+
+</body>
+
+<!-- Skawiński Z39_JS -->
+</html>

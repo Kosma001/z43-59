@@ -1,0 +1,36 @@
+<html>
+ <body>
+ <textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta charset="utf-8"><title>Zadanie22</title></head>
+<body>
+
+a = <input id="a_dana_ska">
+b = <input id="b_dana_ska"><br><br>
+
+<button onclick="Pole_ska()">Pole</button>
+<button onclick="obwod_ska()">Obwód</button>
+
+<div id="wyprowadz_pole_ska"></div>
+<div id="wyprowadz_obwod_ska"></div>
+
+<script>
+function Pole_ska(){
+  var a = parseFloat(a_dana_ska.value);
+  var b = parseFloat(b_dana_ska.value);
+  wyprowadz_pole_ska.innerHTML = "Pole = " + (a*b);
+}
+
+function obwod_ska(){
+  var a = parseFloat(a_dana_ska.value);
+  var b = parseFloat(b_dana_ska.value);
+  wyprowadz_obwod_ska.innerHTML = "Obwód = " + (2*(a+b));
+}
+</script>
+
+</body>
+</html>
+</textarea>
+ </body>
+</html>

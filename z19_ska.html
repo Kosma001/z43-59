@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Zadanie19</title>
+</head>
+<body>
+  <h2>Wszystko o KWADRACIE</h2>
+  Podaj długość boku: <input id="dlugosc"><br><br>
+  <button onclick="pole_ska()">Pole</button>
+  <button onclick="obwod_ska()">Obwod</button>
+  <div id="nazwa"></div>
+
+<script>
+function pole_ska(){
+  var a = parseFloat(document.getElementById('dlugosc').value);
+  document.getElementById("nazwa").innerHTML = "Pole = " + (a*a);
+}
+function obwod_ska(){
+  var a = parseFloat(document.getElementById('dlugosc').value);
+  document.getElementById("nazwa").innerHTML = "Obwód = " + (4*a);
+}
+</script>
+</body>
+</html>

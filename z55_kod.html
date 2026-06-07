@@ -1,0 +1,50 @@
+
+<html>
+ <body>
+ <textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Zadanie 55</title>
+</head>
+<body>
+
+<script>
+
+var a_ska=parseInt(prompt("Podaj wysokość a=",""));
+var b_ska=parseInt(prompt("Podaj szerokość b=",""));
+
+for(var i_ska=1;i_ska<=b_ska;i_ska++)
+{
+    document.write("*");
+}
+
+document.write("<br>");
+
+var wiersz_ska="*";
+
+for(var i_ska=1;i_ska<=(b_ska-2);i_ska++)
+{
+    wiersz_ska=wiersz_ska+"&nbsp&nbsp";
+}
+
+wiersz_ska=wiersz_ska+"*";
+
+for(var i_ska=1;i_ska<=(a_ska-2);i_ska++)
+{
+    document.write(wiersz_ska+"<br>");
+}
+
+for(var i_ska=1;i_ska<=b_ska;i_ska++)
+{
+    document.write("*");
+}
+
+</script>
+
+</body>
+</html>
+</textarea>
+ </body>
+</html>

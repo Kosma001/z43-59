@@ -1,0 +1,39 @@
+<html>
+ <body>
+ <textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Zadanie18</title>
+</head>
+<body>
+  <button onclick="run()">Uruchom zadanie 18</button>
+
+<script>
+function suma_ska(a,b){ return a + b; }
+function odejmowanie_ska(a,b){ return a - b; }
+function mnozenie_ska(a,b){ return a * b; }
+function od_kwadratu_ska(a,b){
+  return { a2: a*a, b2: b*b };
+}
+function reszta_z_dzielenia_a_przez_b_ska(a,b){ return a % b; }
+
+function run(){
+  var a = parseFloat(prompt("a=",""));
+  var b = parseFloat(prompt("b=",""));
+
+  document.write("a = "+a+" , b = "+b+"<br><br>");
+  document.write("suma = " + suma_ska(a,b) + "<br>");
+  document.write("odejmowanie = " + odejmowanie_ska(a,b) + "<br>");
+  document.write("mnozenie = " + mnozenie_ska(a,b) + "<br>");
+  var q = od_kwadratu_ska(a,b);
+  document.write("a^2 = "+q.a2+" , b^2 = "+q.b2+"<br>");
+  document.write("reszta = " + reszta_z_dzielenia_a_przez_b_ska(a,b) + "<br>");
+}
+</script>
+</body>
+</html>
+</textarea>
+ </body>
+</html>

@@ -1,0 +1,41 @@
+
+<html>
+ <body>
+ <textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Skawinski Z47</title>
+</head>
+<body>
+
+<script>
+let liczba_ska=parseInt(prompt("Podaj liczbę",""));
+let ile=10;
+let rozmiar=42;
+
+document.write("Ilość wykonania pętli = "+ile+"<br>");
+document.write("Wielkość liter = "+rozmiar+"px<br><br>");
+
+if(liczba_ska%2==0)
+{
+    for(let i_ska=1;i_ska<=ile;i_ska++)
+    {
+        document.write("<span style='color:blue;font-size:"+rozmiar+"px'>Skawinski</span><br>");
+    }
+}
+else
+{
+    for(let i_ska=1;i_ska<=ile;i_ska++)
+    {
+        document.write("<span style='color:green;font-size:"+rozmiar+"px'>Kosma</span><br>");
+    }
+}
+</script>
+
+</body>
+</html>
+</textarea>
+ </body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Zadanie 53 - Skawinski</title>
+</head>
+
+<body>
+
+<script>
+
+var ile_ska = parseInt(prompt("Ile razy powtórzyć napis?",""));
+var tekst_ska = prompt("Podaj tekst (np. inicjały):","KS");
+
+for(var i_ska = 1; i_ska <= ile_ska; i_ska++)
+{
+    for(var k_ska = 1; k_ska <= i_ska; k_ska++)
+    {
+        document.write("&nbsp;");
+    }
+
+    document.write(i_ska + "_" + tekst_ska + "_" + i_ska + "<br>");
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+
+<html>
+ <body>
+ <textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Zadanie 56</title>
+</head>
+<body>
+
+<script>
+
+var imie_ska=prompt("Podaj imię","");
+var nazwisko_ska=prompt("Podaj nazwisko","");
+
+var a_ska=(nazwisko_ska.length % 4)+5;
+var b_ska=(imie_ska.length % 6)+20;
+
+for(var i_ska=1;i_ska<=b_ska;i_ska++)
+{
+    document.write("*");
+}
+
+document.write("<br>");
+
+for(var i_ska=1;i_ska<=a_ska-2;i_ska++)
+{
+    document.write("*");
+
+    for(var k_ska=1;k_ska<=2*(b_ska-2);k_ska++)
+    {
+        document.write("&nbsp;");
+    }
+
+    document.write("*<br>");
+}
+
+for(var i_ska=1;i_ska<=b_ska;i_ska++)
+{
+    document.write("*");
+}
+
+</script>
+
+</body>
+</html>
+</textarea>
+ </body>
+</html>

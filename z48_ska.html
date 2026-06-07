@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Skawinski Z48</title>
+</head>
+<body>
+
+<script>
+let a_ska,h_ska;
+
+do{
+ a_ska=parseFloat(prompt("Podaj podstawę a > 0",""));
+}while(a_ska<=0);
+
+do{
+ h_ska=parseFloat(prompt("Podaj wysokość h > 0",""));
+}while(h_ska<=0);
+
+let pole=(a_ska*h_ska)/2;
+
+document.write("a="+a_ska+"<br>");
+document.write("h="+h_ska+"<br>");
+document.write("Pole="+pole);
+</script>
+
+</body>
+</html>

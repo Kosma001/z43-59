@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Skawiński Z41_KOD</title>
+<style>
+h1 { text-transform: uppercase; }
+</style>
+</head>
+
+<body>
+
+<h1>Proste działania - Skawiński 3K</h1>
+
+<label for="a">Podaj pierwszą liczbę:</label> <input type="number" id="a">
+<br><br>
+
+<label for="b">Podaj drugą liczbę:</label> <input type="number" id="b">
+<br><br>
+
+<input type="button" value="DODAWANIE" onclick="suma_skaw()">
+<input type="button" value="ODEJMOWANIE" onclick="roznica_skaw()">
+<input type="button" value="MNOŻENIE" onclick="iloczyn_skaw()">
+<input type="button" value="DZIELENIE" onclick="iloraz_skaw()">
+<input type="button" value="TEORIA-Skawiński" onclick="teoria_skaw()">
+
+<div id="wynik" style="margin-top:20px;"></div>
+
+<script>
+
+function suma_skaw() {
+var a = document.getElementById("a").value;
+var b = document.getElementById("b").value;
+
+if (a == "" || b == "") {
+document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+} else {
+a = parseFloat(a);
+b = parseFloat(b);
+var suma = (a + b).toFixed(2);
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + suma;
+}
+}
+
+function roznica_skaw() {
+var a = document.getElementById("a").value;
+var b = document.getElementById("b").value;
+
+if (a == "" || b == "") {
+document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+} else {
+a = parseFloat(a);
+b = parseFloat(b);
+var roznica = (a - b).toFixed(2);
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + roznica;
+}
+}
+
+function iloczyn_skaw() {
+var a = document.getElementById("a").value;
+var b = document.getElementById("b").value;
+
+if (a == "" || b == "") {
+document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+} else {
+a = parseFloat(a);
+b = parseFloat(b);
+var iloczyn = (a * b).toFixed(2);
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + iloczyn;
+}
+}
+
+function iloraz_skaw() {
+var a = document.getElementById("a").value;
+var b = document.getElementById("b").value;
+
+if (a == "" || b == "") {
+document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+} else {
+a = parseFloat(a);
+b = parseFloat(b);
+
+if (b == 0) {
+document.getElementById("wynik").innerHTML = "Nie wolno dzielić przez zero.";
+} else {
+var iloraz = (a / b).toFixed(2);
+document.getElementById("wynik").innerHTML = "Wynik działania wynosi: " + iloraz;
+}
+}
+}
+
+function teoria_skaw() {
+document.getElementById("wynik").innerHTML = 
+"<font color=green>1. Linia kodu</font><br>" +
+"&lt;label for=\"a\"&gt;Podaj pierwszą liczbę:&lt;/label&gt; &lt;input type=\"number\" id=\"a\"&gt;<br>" +
+"Tworzy etykietę i pole do wpisania liczby.<br><br>" +
+
+"<font color=green>2. Linia kodu</font><br>" +
+"&lt;input type=\"button\" value=\"DODAWANIE\" onclick=\"suma()\"&gt;<br>" +
+"Tworzy przycisk uruchamiający funkcję dodawania.<br><br>" +
+
+"<font color=green>3. Linia kodu</font><br>" +
+"var a = document.getElementById(\"a\").value;<br>" +
+"Pobiera wartość z pola a.<br><br>" +
+
+"<font color=green>4. Linia kodu</font><br>" +
+"if (a == \"\" || b == \"\")<br>" +
+"Sprawdza czy pola są puste.<br><br>" +
+
+"<font color=green>5. Linia kodu</font><br>" +
+"document.getElementById(\"wynik\").innerHTML = \"Wynik działania wynosi: \" + suma;<br>" +
+"Wyświetla wynik na stronie.";
+}
+
+</script>
+
+</body>
+</html>
+
+<!-- Skawiński Z41_KOD -->

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Zadanie 23</title>
+</head>
+<body>
+
+D = <input id="D"> 
+X = <input id="X"><br><br>
+
+<button onclick="obliczenia()">OBLICZ</button>
+
+<div id="dlugosc"></div>
+
+<script>
+function obliczenia() {
+    var d = parseFloat(document.getElementById("D").value);
+    var x = parseFloat(document.getElementById("X").value);
+
+    var len = Math.sqrt(d*d + x*x);
+    var sinA = d / len;
+    var aRad = Math.asin(sinA);
+    var aDeg = aRad * (180 / Math.PI);
+
+    dlugosc.innerHTML =
+        "Długość drabiny = " + len.toFixed(4) + "<br>" +
+        "Alfa = " + aDeg.toFixed(4);
+}
+</script>
+
+</body>
+</html>

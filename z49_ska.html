@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Skawinski Zadanie 49</title>
+</head>
+<body>
+
+<script>
+
+do
+{
+    var a_ska = parseFloat(prompt("Podaj bok a:",""));
+    var b_ska = parseFloat(prompt("Podaj bok b:",""));
+    var c_ska = parseFloat(prompt("Podaj bok c:",""));
+
+}
+while(
+       !(a_ska > 0 &&
+         b_ska > 0 &&
+         c_ska > 0 &&
+         a_ska + b_ska > c_ska &&
+         a_ska + c_ska > b_ska &&
+         b_ska + c_ska > a_ska)
+      );
+
+document.write("Podane boki tworzą trójkąt.<br>");
+document.write("a = " + a_ska + "<br>");
+document.write("b = " + b_ska + "<br>");
+document.write("c = " + c_ska);
+
+</script>
+
+</body>
+</html>

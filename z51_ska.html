@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Skawinski Zadanie 51</title>
+</head>
+<body>
+
+<script>
+
+var n_ska = parseInt(prompt("Podaj n =", ""));
+
+var silnia_ska = 1;
+
+if(n_ska == 0)
+{
+    silnia_ska = 1;
+}
+else
+{
+    for(var i_ska = 1; i_ska <= n_ska; i_ska++)
+    {
+        silnia_ska = silnia_ska * i_ska;
+    }
+}
+
+document.write("n = " + n_ska + "<br>");
+document.write(n_ska + "! = " + silnia_ska);
+
+</script>
+
+</body>
+</html>
